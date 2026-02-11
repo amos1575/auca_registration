@@ -134,6 +134,34 @@ The application will start on **http://localhost:8080**
   }
 ]
 ```
+**question 3 screenshots**
+
+**Get all menu Items**
+<img width="1920" height="1007" alt="image" src="https://github.com/user-attachments/assets/56babdd8-42ca-4fda-94ba-1aa7494cddf4" />
+**Get menu Item By ID**
+
+<img width="1920" height="1015" alt="image" src="https://github.com/user-attachments/assets/2ed1e9e5-64bd-458c-a130-4776caa7b06b" />
+
+**Get items by category**
+<img width="1920" height="1010" alt="image" src="https://github.com/user-attachments/assets/64595499-08ab-4f6e-aa8e-05e882fca777" />
+
+**Get available items**
+<img width="1920" height="1015" alt="image" src="https://github.com/user-attachments/assets/582a9767-be24-4cd8-bc12-fe937b504b37" />
+
+**search menu Items**
+<img width="1914" height="1003" alt="image" src="https://github.com/user-attachments/assets/fec347c2-4f38-4e63-bb18-bd88df8e1a0e" />
+**Add new Menu Items**
+<img width="1919" height="1033" alt="image" src="https://github.com/user-attachments/assets/b0e45e51-43c2-46fb-8ed7-e9a3f8d03ded" />
+
+**Toggle item Availability**
+<img width="1920" height="1033" alt="image" src="https://github.com/user-attachments/assets/f7e81885-699c-4d15-8529-34c3b760056c" />
+
+**Delete menu Item**
+<img width="1919" height="1014" alt="image" src="https://github.com/user-attachments/assets/921a2901-7431-4034-b33a-134864229961" />
+
+
+
+
 
 ---
 
@@ -173,6 +201,7 @@ The application will start on **http://localhost:8080**
   }
 ]
 ```
+
 
 ---
 
