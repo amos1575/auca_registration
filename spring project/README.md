@@ -1,0 +1,281 @@
+# Spring Boot RESTful API Practical Questions - Module 1-3
+
+This project contains comprehensive solutions for all Spring Boot REST API practical questions.
+
+## Project Structure
+
+```
+spring project/
+├── question1-library-api/
+├── question2-student-api/
+├── question3-menu-api/
+├── question4-product-api/
+├── question5-task-api/
+└── bonus-user-profile-api/
+```
+
+## Quick Start
+
+Each project is a standalone Spring Boot application. To run any project:
+
+```bash
+cd question1-library-api
+mvn spring-boot:run
+```
+
+The application will start on **http://localhost:8080**
+
+---
+
+## Question 1: Library Book Management API
+
+**Port:** 8080
+
+### Endpoints
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | `/api/books` | Get all books |
+| GET | `/api/books/{id}` | Get book by ID |
+| GET | `/api/books/search?title={title}` | Search books by title |
+| POST | `/api/books` | Add new book |
+| DELETE | `/api/books/{id}` | Delete book by ID |
+
+### Sample Request/Response
+
+**GET /api/books**
+```json
+[
+  {
+    "id": 1,
+    "title": "Clean Code",
+    "author": "Robert Martin",
+    "isbn": "978-0132350884",
+    "publicationYear": 2008
+  }
+]
+```
+
+**POST /api/books**
+```json
+{
+  "id": 4,
+  "title": "Design Patterns",
+  "author": "Gang of Four",
+  "isbn": "978-0201633610",
+  "publicationYear": 1994
+}
+```
+
+---
+
+## Question 2: Student Registration API
+
+**Port:** 8080 (change port in application.properties if running with Question 1)
+
+### Endpoints
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | `/api/students` | Get all students |
+| GET | `/api/students/{studentId}` | Get student by ID |
+| GET | `/api/students/major/{major}` | Get students by major |
+| GET | `/api/students/filter?gpa={minGpa}` | Filter by GPA |
+| POST | `/api/students` | Register new student |
+| PUT | `/api/students/{studentId}` | Update student |
+
+### Sample Request/Response
+
+**GET /api/students**
+```json
+[
+  {
+    "studentId": 1,
+    "firstName": "John",
+    "lastName": "Doe",
+    "email": "john@example.com",
+    "major": "Computer Science",
+    "gpa": 3.8
+  }
+]
+```
+
+---
+
+## Question 3: Restaurant Menu API
+
+**Port:** 8080
+
+### Endpoints
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | `/api/menu` | Get all menu items |
+| GET | `/api/menu/{id}` | Get menu item by ID |
+| GET | `/api/menu/category/{category}` | Get items by category |
+| GET | `/api/menu/available?available=true` | Get available items |
+| GET | `/api/menu/search?name={name}` | Search by name |
+| POST | `/api/menu` | Add menu item |
+| PUT | `/api/menu/{id}/availability` | Toggle availability |
+| DELETE | `/api/menu/{id}` | Delete menu item |
+
+### Sample Request/Response
+
+**GET /api/menu**
+```json
+[
+  {
+    "id": 1,
+    "name": "Spring Rolls",
+    "description": "Crispy vegetable spring rolls",
+    "price": 5.99,
+    "category": "Appetizer",
+    "available": true
+  }
+]
+```
+
+---
+
+## Question 4: E-Commerce Product API
+
+**Port:** 8080
+
+### Endpoints
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | `/api/products?page=0&limit=10` | Get all products (paginated) |
+| GET | `/api/products/{productId}` | Get product by ID |
+| GET | `/api/products/category/{category}` | Get by category |
+| GET | `/api/products/brand/{brand}` | Get by brand |
+| GET | `/api/products/search?keyword={keyword}` | Search products |
+| GET | `/api/products/price-range?min=100&max=500` | Get by price range |
+| GET | `/api/products/in-stock` | Get in-stock products |
+| POST | `/api/products` | Add product |
+| PUT | `/api/products/{productId}` | Update product |
+| PATCH | `/api/products/{productId}/stock?quantity=20` | Update stock |
+| DELETE | `/api/products/{productId}` | Delete product |
+
+### Sample Request/Response
+
+**GET /api/products**
+```json
+[
+  {
+    "productId": 1,
+    "name": "Laptop Pro",
+    "description": "High performance laptop",
+    "price": 1299.99,
+    "category": "Electronics",
+    "stockQuantity": 15,
+    "brand": "Dell"
+  }
+]
+```
+
+---
+
+## Question 5: Task Management API
+
+**Port:** 8080
+
+### Endpoints
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | `/api/tasks` | Get all tasks |
+| GET | `/api/tasks/{taskId}` | Get task by ID |
+| GET | `/api/tasks/status?completed=false` | Get by status |
+| GET | `/api/tasks/priority/{priority}` | Get by priority |
+| POST | `/api/tasks` | Create task |
+| PUT | `/api/tasks/{taskId}` | Update task |
+| PATCH | `/api/tasks/{taskId}/complete` | Mark as completed |
+| DELETE | `/api/tasks/{taskId}` | Delete task |
+
+### Sample Request/Response
+
+**GET /api/tasks**
+```json
+[
+  {
+    "taskId": 1,
+    "title": "Complete project",
+    "description": "Finish the Spring Boot project",
+    "completed": false,
+    "priority": "HIGH",
+    "dueDate": "2026-02-15"
+  }
+]
+```
+
+---
+
+## Bonus: User Profile API
+
+**Port:** 8080
+
+### Endpoints
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | `/api/users` | Get all users |
+| GET | `/api/users/{userId}` | Get user by ID |
+| GET | `/api/users/username/{username}` | Get by username |
+| GET | `/api/users/country/{country}` | Get by country |
+| GET | `/api/users/age-range?minAge=20&maxAge=30` | Filter by age |
+| POST | `/api/users` | Create user |
+| PUT | `/api/users/{userId}` | Update user |
+| PATCH | `/api/users/{userId}/activate` | Activate user |
+| PATCH | `/api/users/{userId}/deactivate` | Deactivate user |
+| DELETE | `/api/users/{userId}` | Delete user |
+
+### Sample Request/Response
+
+**GET /api/users**
+```json
+{
+  "success": true,
+  "message": "Users retrieved successfully",
+  "data": [
+    {
+      "userId": 1,
+      "username": "john_doe",
+      "email": "john@example.com",
+      "fullName": "John Doe",
+      "age": 28,
+      "country": "USA",
+      "bio": "Software developer",
+      "active": true
+    }
+  ]
+}
+```
+
+---
+
+## Testing with Postman
+
+1. Import the endpoints into Postman
+2. Use the sample request/response examples above
+3. Test each HTTP method for all endpoints
+4. Verify appropriate status codes (200, 201, 204, 404)
+
+## Code Quality
+
+- ✅ Meaningful variable names
+- ✅ Proper Java naming conventions
+- ✅ Clean code structure
+- ✅ Appropriate HTTP methods and status codes
+- ✅ RESTful best practices
+
+## Key Technologies
+
+- Spring Boot 2.5.4
+- Spring Web
+- Java 17
+- Maven
+
+---
+
+**Submission:** Create a git branch named `restFull_api_StudentId` and push all projects to that branch.
