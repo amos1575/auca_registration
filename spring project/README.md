@@ -201,6 +201,41 @@ The application will start on **http://localhost:8080**
   }
 ]
 ```
+**Get All Products**
+<img width="1920" height="1036" alt="image" src="https://github.com/user-attachments/assets/736c6004-24f3-443d-aa7a-da15b00c2d98" />
+**Get Products With Pagination**
+<img width="1919" height="1037" alt="image" src="https://github.com/user-attachments/assets/945e8c06-6c6f-457b-bfc5-72783e76a0f8" />
+**Get Product By ID**
+<img width="1920" height="1037" alt="image" src="https://github.com/user-attachments/assets/d430977c-8333-4ca1-9825-7025c57db67f" />
+**Get Products By Category**
+<img width="1920" height="1041" alt="image" src="https://github.com/user-attachments/assets/8438099a-eac1-47c0-b78e-759333271239" />
+**Get Products BY brand**
+<img width="1916" height="1042" alt="image" src="https://github.com/user-attachments/assets/79df07c1-e502-4a95-9ac9-1e522811a74d" />
+**Searc Products**
+<img width="1919" height="1039" alt="image" src="https://github.com/user-attachments/assets/e0773d87-2507-4ce3-97d1-db31c979caf3" />
+**Get Products by Price Range**
+<img width="1920" height="1039" alt="image" src="https://github.com/user-attachments/assets/bcc86c37-39e7-40d7-8f44-d75709c3fd83" />
+**Get In-Stock Products**
+<img width="1913" height="1040" alt="image" src="https://github.com/user-attachments/assets/a039ff54-7abc-4bb5-96bb-8e183d14fd68" />
+**Add New Product**
+<img width="1889" height="1036" alt="image" src="https://github.com/user-attachments/assets/fbb16c76-5efe-4abc-9b3f-b44426c4c5b0" />
+**Update Product**
+<img width="1920" height="1037" alt="image" src="https://github.com/user-attachments/assets/3b802864-da10-4f75-8fa7-18bbf5fab10e" />
+**Update Stock Quantity**
+<img width="1918" height="1044" alt="image" src="https://github.com/user-attachments/assets/c53df8e5-1710-48c7-a04d-fb39935df942" />
+**Delete Product**
+<img width="1920" height="1038" alt="image" src="https://github.com/user-attachments/assets/0eee6f6a-4da3-445d-90ae-e542e90c34e3" />
+
+
+
+
+
+
+
+
+
+
+
 
 
 ---
