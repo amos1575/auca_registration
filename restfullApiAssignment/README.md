@@ -48,13 +48,12 @@ The application will start on `http://localhost:8084`
   "stockQuantity": 10
 }
 ```
+**POST IMAGE**
+<img width="1920" height="713" alt="POST" src="https://github.com/user-attachments/assets/4483009b-f073-4d9b-bfd0-b880a122eeac" />
+let's see in Database
+<img width="1920" height="852" alt="ADD NEW PRODUCT DB" src="https://github.com/user-attachments/assets/9613d48d-d4f3-4e21-bd9c-d715ffa0a718" />
 
-### GET - Retrieve Products
-- **URL**: `GET http://localhost:8084/api/products`
-- **Purpose**: Get all products from the database
 
-- **URL**: `GET http://localhost:8084/api/products/{id}`
-- **Purpose**: Get a specific product by ID
 
 ### PUT - Update a Product
 - **URL**: `PUT http://localhost:8084/api/products/{id}`
@@ -70,10 +69,23 @@ The application will start on `http://localhost:8084`
   "stockQuantity": 5
 }
 ```
+**PUT IMAGE**
+<img width="1920" height="743" alt="UPDATE" src="https://github.com/user-attachments/assets/491f508e-a0d2-4617-bde7-b6dda4bfb800" />
+let's see if the data base has also updated
+<img width="1920" height="760" alt="UPDATED DB" src="https://github.com/user-attachments/assets/bedae44b-20ee-4cca-981a-bf9a4689c4c5" />
+
+
 
 ### DELETE - Delete a Product
 - **URL**: `DELETE http://localhost:8084/api/products/{id}`
 - **Purpose**: Delete a product by ID
+**DELETE IMAGE**
+<img width="1920" height="718" alt="DELETE" src="https://github.com/user-attachments/assets/d805902b-4155-482f-b151-567c9543dd54" />
+let's see if the product have been deleted in the database also
+<img width="1920" height="762" alt="DELETED DB" src="https://github.com/user-attachments/assets/b6de5f39-46d8-4c76-b882-0d53d0627317" />
+
+
+
 
 ## Test with cURL
 
@@ -82,15 +94,7 @@ The application will start on `http://localhost:8084`
 curl -X POST http://localhost:8084/api/products -H "Content-Type: application/json" -d '{"name":"Laptop","description":"Gaming laptop with high specs","price":1200.00,"category":"Electronics","stockQuantity":10}'
 ```
 
-### Get All Products
-```bash
-curl -X GET http://localhost:8084/api/products
-```
 
-### Get Product by ID
-```bash
-curl -X GET http://localhost:8084/api/products/1
-```
 
 ### Update a Product
 ```bash
